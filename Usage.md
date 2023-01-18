@@ -21,9 +21,7 @@ http.post("/sendmsg_confirmation.php",flood_param, 'cookie'=>session_id)
 
 4) register on the platform with a test account and insert the credentials in the command together with the number of comments to be flooded identified by <int>
 
-start the script with the command:
-
-$ ruby ​​PostFlood <host.com> <username> <password> <int>
+start the script with the command:     $ruby ​​PostFlood <host.com> <username> <password> <int>
 
 
 

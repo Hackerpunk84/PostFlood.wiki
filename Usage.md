@@ -9,7 +9,7 @@ use the browser inspector to retrieve the tag names
 
 2)replace or add html tags: 'name' ,'comment', 'cat' with those retrieved from the input form to comment or write a post
 
-`flood_param = U`RI.encode_www_form({'name'=>'FLOOD','comment' =>'FROM RUBY','cat' =>'1'})``
+`flood_param `= U`RI.encode_www_form({'name'=>'FLOOD','comment' =>'FROM RUBY','cat' =>'1'})```
 
 ------------------------------------------------------------------------------------------------------------------------------------------
 

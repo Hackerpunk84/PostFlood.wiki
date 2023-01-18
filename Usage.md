@@ -23,7 +23,7 @@ http.post("/sendmsg_confirmation.php",flood_param, 'cookie'=>session_id)
 
 start the script with the command:     
 
-$ruby ​​PostFlood host.com username password int
+$ruby ​​PostFlood <host.com> <username> <password> <int>
 
 
 
